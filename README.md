@@ -1,8 +1,6 @@
-**MySQL Italian Recipes Database**
+# MySQL Italian Recipes Database
 
-N.B. Il file [documentazione](Massimo_Belfiore_X81001087_relazioneprogetto.pdf) contiene la documentazione **dettagliata** del progetto.
-
-DBMS: MySQL.
+N.B. Il file [Massimo_Belfiore_X81001087_relazioneprogetto](Massimo_Belfiore_X81001087_relazioneprogetto.pdf) contiene la documentazione **dettagliata** del progetto.
 
 **Descrizione**
 
