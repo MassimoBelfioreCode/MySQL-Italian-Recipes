@@ -1,7 +1,10 @@
 **MySQL Italian Recipes Database**
 
-(Il file Massimo_Belfiore_X81001087_relazioneprogetto.pdf contiene la documentazione **dettagliata** del progetto.)
+N.B. Il file [documentazione](Massimo_Belfiore_X81001087_relazioneprogetto.pdf) contiene la documentazione **dettagliata** del progetto.
+
 DBMS: MySQL.
+
+**Descrizione**
 
 Questo progetto consiste nella **progettazione** e quindi **realizzazione** del **database** relazionale per una piattaforma di ricette di cucina italiana e gestione delle recensioni. Include la progettazione, la creazione delle tabelle, il popolamento dei dati, una serie di query SQL dimostrative e uno script php che mostra la ricetta del giorno.
 
@@ -22,13 +25,13 @@ Il Database realizzato è stato ottimizzato tramite l'aggiunta di indici. Il dat
 
 **Contenuto degli script**
 
-«» Lo script db_ricette.sql contiene il codice per creare il database.
+«» Lo script `db_ricette.sql` contiene il codice per creare il database.
 
-«» Lo script operazioni.sql contiene l’implementazione in SQL delle operazioni previste.
+«» Lo script `operazioni.sql` contiene l’implementazione in SQL delle operazioni previste.
 
-«» Lo script trigger.sql contiene dei trigger.
+«» Lo script `trigger.sql` contiene dei trigger.
 
-«» Lo script homepage_piattaforma_ricette.php contiene il codice per visualizzare sul Web Browser dell'utente la ricetta del giorno.
+«» Lo script `homepage_piattaforma_ricette.php` contiene il codice per visualizzare sul Web Browser dell'utente la ricetta del giorno.
 
 **Utilizzare il Database**
 
@@ -39,7 +42,7 @@ Istruzioni:
 
     CREATE DATABASE piattaforma_ricette;
 
-    Importa il file ricette.sql.
+    Importa il file `ricette.sql`.
     Esegui le query dimostrative presenti in operazioni.sql.
 
 Alternativamente è possibile utilizzare MySQL CLI prima installandolo sulla propria macchina e successivamente creando un utente. --> Istruzioni su come configurare un database MySQL utilizzando la shell mysql:
